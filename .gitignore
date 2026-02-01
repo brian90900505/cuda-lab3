@@ -1,0 +1,22 @@
+# ===== CUDA / C build artifacts =====
+*.so
+*.o
+*.out
+*.log
+
+# executables (no extension)
+hello_cuda
+hello_cuda_blocks
+vec_add
+vec_add_compare
+matrix_cpu
+matrix_gpu_naive
+matrix_gpu_tiled
+matrix_cublas
+
+# ===== Python / Jupyter =====
+__pycache__/
+.ipynb_checkpoints/
+
+# ===== OS junk =====
+.DS_Store
